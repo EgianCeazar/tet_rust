@@ -33,3 +33,6 @@ Multiplayer, QUICK PLAY, garbage, replays and ZEN's own level system.
   [Triangle.js](https://github.com/halp1/triangle), MIT License, Copyright (c) 2025 halp. Its license text is in `THIRD_PARTY.md`.
 
 This is an unofficial fan project. TETR.IO is a trademark of osk. All graphics and sound here are original.
+
+## License
+[MIT](LICENSE). The kick tables come from Triangle.js, also MIT; see [THIRD_PARTY.md](THIRD_PARTY.md).
